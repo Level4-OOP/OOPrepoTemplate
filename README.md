@@ -14,6 +14,7 @@ Results for each exercise must be documented in results.md is the relevant direc
 ## Notes
 Add your notes and top tips here.
 
+### [Weekly Exercise Completed Form - Update this each time you complete an exercise (or it won't get marked as on time).](https://forms.gle/dNHWeM39RsHWKd448)
 ## The small print
 WARNING: Do NOT use VSCode (it is a very basic environment and won't work with component 2). I suggest you use IntelliJ, although Eclipse is fine.  
 
@@ -27,7 +28,7 @@ By the end you will have a complete set of projects for the exercises and a proj
 For each project you should update results.md file and show the output of your project.
 This portfolio is marked and therefore needs to follow these instructions exactly or you will lose marks.
 
-Each time you complete an exercise you must [record it on the Form](https://forms.gle/xtv7WoBqfscVUoH67), the link is here and on each week's results sheet. 
+Each time you complete an exercise you must [record it on the Form](https://forms.gle/dNHWeM39RsHWKd448).   
 This alerts us to the fact that you need something to be marked. 
 Don't forget to click "submit" at the bottom after each completion of a set of exercises.
 You won't be answering ALL the questions on the form each time, as all the exercises are on it. Just complete it for the week you have done and by the end you will have done it all.

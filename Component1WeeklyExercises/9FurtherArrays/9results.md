@@ -1,6 +1,6 @@
 # 9 Further Arrays
 15 marks  
-**to be committed to GitHub by 1st December**
+**to be committed to GitHub by 20th April**
 
 1 Histogram  -- todo  
 2 LL Bank Accounts   -- todo  
@@ -8,7 +8,7 @@
 4 Quiz Time -- todo  
 
 Please replace **todo** with **complete** when done.  
-ecord your progress on the [OOP form](https://forms.gle/RiMroDpV1c1CTbHV9)
+Record your progress on the OOP Form on README.md.
 
 ---
 
