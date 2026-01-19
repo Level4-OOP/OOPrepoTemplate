@@ -15,7 +15,9 @@ Results for each exercise must be documented in results.md is the relevant direc
 Add your notes and top tips here.
 
 ## The small print
-The hand in dates for each weekly exercise includes the flexible deadline, as it is two weeks and not one.
+WARNING: Do NOT use VSCode (it is a very basic environment and won't work with component 2). I suggest you use IntelliJ, although Eclipse is fine.  
+
+The hand in dates for each weekly exercise includes the flexible deadline, as it is two weeks and not one.    
 Do not commit again to an exercises after your hand in deadline if you have done it (if you haven't by then then you can but it will be recorded as late).
 Enter your details above. Keep your portfolio up to date.
 You can use this file to keep any notes that you may find useful in the future.
@@ -25,7 +27,7 @@ By the end you will have a complete set of projects for the exercises and a proj
 For each project you should update results.md file and show the output of your project.
 This portfolio is marked and therefore needs to follow these instructions exactly or you will lose marks.
 
-Each time you complete an exercise you must [record it on the Form](https://forms.gle/RiMroDpV1c1CTbHV9), the link is here and on each week's results sheet. 
+Each time you complete an exercise you must [record it on the Form](https://forms.gle/xtv7WoBqfscVUoH67), the link is here and on each week's results sheet. 
 This alerts us to the fact that you need something to be marked. 
 Don't forget to click "submit" at the bottom after each completion of a set of exercises.
 You won't be answering ALL the questions on the form each time, as all the exercises are on it. Just complete it for the week you have done and by the end you will have done it all.

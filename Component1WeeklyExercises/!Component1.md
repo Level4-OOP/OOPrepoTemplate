@@ -8,5 +8,5 @@ To be marked you must ensure all of the following:
 * committed to your repository in the OOP GitHub classroom, it the correct directory.
 * committed before 12:00 on the date given on xresults.md
 * xresults.md (eg week1's is 1results.md) is updated with outputs from programs.
-* Submission logged on the [OOP form](https://forms.gle/RiMroDpV1c1CTbHV9)
+* Submission logged on the [OOP form](https://forms.gle/xtv7WoBqfscVUoH67)
 * You will be eligible for full marks for each week's worth submitted on time, you will be eligible for 50% of the marks if you hand in late but before the final assignment deadline (same deadline as component 2.)
