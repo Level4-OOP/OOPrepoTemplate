@@ -1,4 +1,4 @@
-# 3 Data And Expressions
+# 3 Selection And Iteration
 12 marks  
 **to be committed to GitHub by 23rd February**
 
