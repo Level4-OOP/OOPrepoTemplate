@@ -41,44 +41,22 @@ The following program reads three integers and prints the average. Fill in the b
 //   Read three integers from the user and print their average
 // *******************************************************************
 
-
-import java.util.Scanner;
-public class Average
+void main()
 {
-    public static void main(String[] args)
-    {
-       int val1, val2, val3;
-       double average;
-       Scanner scan = new Scanner(System.in) ;
+    int val1, val2, val3;
+    double average;
 
+    // get three values from user
+    IO.println("Please enter three integers and " +
+               "I will compute their average");
 
-       // get three values from user
-       System.out.println("Please enter three integers and " +
-                       "I will compute their average");
-
-
-       ____________________________________
-
-
-       ____________________________________
-
-
-       ____________________________________
-
-
-       //compute the average
-
-
-       ____________________________________
-
-
-       //print the average
-
-
-       ____________________________________
-
-
-    }
+	// get the values
+// your code here
+    // compute the average
+//your code here   
+    // print the average
+//your code here
+  
 }
 ```
 ```
