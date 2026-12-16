@@ -20,44 +20,37 @@ Add the if... else... statements to program Salary to make it run as described a
 //   "Good" or "Poor") are input.
 // ***************************************************************
 
-
-import java.util.Scanner;
 import java.text.NumberFormat;
 
-
-public class Salary
+void main()
 {
-   public static void main (String[] args)
-   {
-       double currentSalary;  // employee's current  salary
-       double raise;          // amount of the raise
-       double newSalary;      // new salary for the employee
-       String rating;         // performance rating
+    double currentSalary;  // employee's current salary
+    double raise;          // amount of the raise
+    double newSalary;      // new salary for the employee
+    String rating;         // performance rating
 
+    String salaryInput = IO.readln("Enter the current salary: ");
+    String trimmedSalary = salaryInput.trim();
+    currentSalary = Double.parseDouble(trimmedSalary);
 
-       Scanner scan = new Scanner(System.in);
+    String ratingInput = IO.readln("Enter the performance rating (Excellent, Good, or Poor): ");
+    rating = ratingInput.trim();
 
+    // Compute the raise using if ...
 
-       System.out.print ("Enter the current salary: ");
-       currentSalary = scan.nextDouble();
-       System.out.print ("Enter the performance rating (Excellent, Good, or Poor): ");
-       rating = scan.next();
+    newSalary = currentSalary + raise;
 
+    // Print the results
+    NumberFormat money = NumberFormat.getCurrencyInstance();
+    String formattedCurrent = money.format(currentSalary);
+    String formattedRaise = money.format(raise);
+    String formattedNew = money.format(newSalary);
 
-       // Compute the raise using if ...
-
-
-       newSalary = currentSalary + raise;
-
-
-       // Print the results
-       NumberFormat money = NumberFormat.getCurrencyInstance();
-       System.out.println();
-       System.out.println("Current Salary:       " + money.format(currentSalary));
-       System.out.println("Amount of your raise: " + money.format(raise));
-       System.out.println("Your new salary:      " + money.format(newSalary));
-       System.out.println();
-    }
+    IO.println();
+    IO.println("Current Salary:       " + formattedCurrent);
+    IO.println("Amount of your raise: " + formattedRaise);
+    IO.println("Your new salary:      " + formattedNew);
+    IO.println();
 }
 ```
 
@@ -90,49 +83,47 @@ Note that the user should be able to enter either upper or lower case r, p, and 
 //   Rock.java
 //
 //   Play Rock, Paper, Scissors with the user
-//          
+//
 // ****************************************************************
-import java.util.Scanner;
 import java.util.Random;
 
-
-public class Rock
+void main()
 {
-   public static void main(String[] args)
-   {
-      String personPlay;    //User's play -- "R", "P", or "S"
-        String computerPlay;  //Computer's play -- "R", "P", or "S"
-        int computerInt;      //Randomly generated number used to determine
-                              //computer's play
+    String personPlay;    // User's play -- "R", "P", or "S"
+    String computerPlay;  // Computer's play -- "R", "P", or "S"
+    int computerInt;      // Randomly generated number used to determine
+                          // computer's play
 
+    Random generator = new Random();
 
-        Scanner scan = new Scanner(System.in);
-        Random generator = new Random();
+    // Get player's play -- note that this is stored as a string
+    String rawInput = IO.readln("Enter your play (R, P, or S): ");
+    String trimmedInput = rawInput.trim();
 
+    // Make player's play uppercase for ease of comparison
+    personPlay = trimmedInput.toUpperCase();
 
-        //Get player's play -- note that this is stored as a string
-        //Make player's play uppercase for ease of comparison
-        //Generate computer's play (0,1,2)
-        //Translate computer's randomly generated play to string
-        switch (computerInt)
-        {
+    // Generate computer's play (0, 1, 2)
+    computerInt = generator.nextInt(3);
 
+    // Translate computer's randomly generated play to string
+    switch (computerInt)
+    {
 
-        }
+    }
 
+    // Print computer's play
+    IO.println("Computer's play: " + computerPlay);
 
-        //Print computer's play
-        //See who won.  Use nested ifs instead of &&.
-        if (personPlay.equals(computerPlay))  
-            System.out.println("It's a tie!");
-        else if (personPlay.equals("R"))
-            if (computerPlay.equals("S"))
-                System.out.println("Rock crushes scissors.  You win!!");
-            else
+    // See who won. Use nested ifs instead of &&.
+    if (personPlay.equals(computerPlay))
+        IO.println("It's a tie!");
+    else if (personPlay.equals("R"))
+        if (computerPlay.equals("S"))
+            IO.println("Rock crushes scissors. You win!!");
+        else
 
-
-                //...  Fill in rest of code
-   }
+            // ... Fill in rest of code
 }
 ```
 
