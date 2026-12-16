@@ -2,14 +2,7 @@
 ## Writing A Simple Java Program
 
 
-You commit all work to repos on yout GitHub account. You should use the standard template and directory structure (ie. don't create your own directories). You will be able to use this when you attempt the online tests (for marks).
-
-
-You should include an associated README.md file which contains the output of the code when run.
-
-
-This week you are going to undertake some simple development work which should allow you to become familiar with your IDE. There are many different IDEs and people can prefer different ones for different reasons. You may have used PyCharm for Python and so find IntelliJ more to your liking (both are made by JetBrains and are very similar). Your module leader prefers Eclipse, as it is more industry standard and highly configurable. The video material uses Eclipse. The choice is yours.
-
+This week you are going to undertake some simple development work which should allow you to become familiar with your IDE. There are many different IDEs and people can prefer different ones for different reasons. You may have used PyCharm for Python and so find IntelliJ more to your liking (both are made by JetBrains and are very similar). 
 
 Start the your IDE.
 
@@ -24,15 +17,12 @@ Start the your IDE.
 
 
 ```
-public class Test
+//----------------------------------------------------
+//  Prints a statement.
+//----------------------------------------------------
+void main()
 {
-   //----------------------------------------------------
-   //  Prints a statement.
-   //----------------------------------------------------
-   public static void main (String[] args)
-   {
-      System.out.println ("An Emergency Broadcast");
-   }
+   System.out.println("An Emergency Broadcast");
 }
 ```
 
@@ -40,10 +30,10 @@ public class Test
 Introduce the following errors, one at a time. Note any messages that the compiler produces. Fix the previous error each time. If no error messages are produced, be prepared to explain why.
 
 
-a. Change Test to test.\
+a. Change main to Main.\
 b. Change Emergency to emergency.\
 c. Remove the first quotation mark in the string.\
-d. Change main to man.\
+d. Change println to print.\
 e. Change println to bogus.\
 f. Remove the semicolon at the end of the println statement.\
 g. Remove the last brace in the program.
@@ -78,5 +68,5 @@ If you complete the exercises above, answer the following questions.
 a. What is the latest version of the Java SDK that is available?\
 b. What is the difference between Java SE and Java ME?\
 c. Which operating system is Java available for?\
-d. Give some other IDEs for Java apart from Eclipse nd IntelliJ?\
+d. Give some other IDEs for Java apart from Eclipse and IntelliJ?\
 e. What is the main() function for in a Java program?
