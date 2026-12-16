@@ -3,7 +3,7 @@
 ***Ensure you commit the exercises to GitHub.***
 
 Resources:
-The Java API documentation is located at: (http://java.sun.com/javase/6/docs/api/)_
+[The Java API documentation is located here](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
 
 ## Programming Projects:
 ***1) Using String Objects***
@@ -28,37 +28,26 @@ Fill in the blanks in the program below as follows:
 //
 //   Play with String objects
 // **************************************************
-public class StringPlay
+void main()
 {
-   public static void main (String[] args)
-   {
-      String college = new String ("Leeds Beckett University"); //Similar for part (a)
+    String college = new String("Leeds Beckett University"); // Similar for part (a)
 
+    ________________________________________________________; // part (a)
 
-      ________________________________________________________; // part (a)
+    int stringLength;
+    String change1, change2, change3;
 
+    ________________________________________________________; // part (b)
 
-      int stringLength;
-      String change1, change2, change3; 
+    IO.println(college + " contains " + stringLength + " characters.");
 
+    change1 = ______________________________________________; // part (c)
 
-      ________________________________________________________; // part (b)
+    change2 = ______________________________________________; // part (d)
 
+    change3 = ______________________________________________; // part (e)
 
-      System.out.println (college + " contains " + stringLength + " characters.");
-
-
-      change1 = ______________________________________________; // part (c)
-
-
-      change2 = ______________________________________________; // part (d)
-
-
-      change3 = ______________________________________________; // part (e)
-
-
-      System.out.println ("The final string is " + change3);
-    }
+    IO.println("The final string is " + change3);
 }
 ```
 ```
