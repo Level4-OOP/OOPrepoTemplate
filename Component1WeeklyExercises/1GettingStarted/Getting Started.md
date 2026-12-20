@@ -4,7 +4,7 @@
 
 This week you are going to undertake some simple development work which should allow you to become familiar with your IDE. There are many different IDEs and people can prefer different ones for different reasons. You may have used PyCharm for Python and so find IntelliJ more to your liking (both are made by JetBrains and are very similar). 
 
-Start the your IDE.
+Start your IDE.
 
 
 ## Programming Projects:
@@ -25,9 +25,10 @@ void main()
    System.out.println("An Emergency Broadcast");
 }
 ```
+Note, this way of starting a Java program (unnamed/compact source file) is new to Java25. Previously it was necessary to define a class. We will do this in a subsequent week.
 
-
-Introduce the following errors, one at a time. Note any messages that the compiler produces. Fix the previous error each time. If no error messages are produced, be prepared to explain why.
+Introduce the following errors, one at a time. Note any messages that the compiler produces. Fix the previous error each time. If no error messages are produced, be prepared to explain why. Write this in your 1results.md,
+ensure your final code is compiling or you won't get the marks.
 
 
 a. Change main to Main.\
@@ -38,8 +39,7 @@ e. Change println to bogus.\
 f. Remove the semicolon at the end of the println statement.\
 g. Remove the last brace in the program.
 
-Now go to README.md and change "1 Hello World        -- to do" to "1 Hello World        -- completed on time".
-Commit your code to your. Give it a sensible comment, such as "Exercise 1 done".
+Now go to `README.md` and change "1 Hello World -- to do" to "1 Hello World -- completed on time" and  "2 An Emergency Broadcast-- to do" to "2 An Emergency Broadcast -- completed on time". Commit your code to your repo and give it a sensible commit message, such as "Exercise 1 done".
 
 (You should do this for all of your exercises but it won't be stated here anymore).
 
@@ -49,7 +49,7 @@ Commit your code to your. Give it a sensible comment, such as "Exercise 1 done".
 **3. Create a second project called “PersonalDetails” and write a program that outputs some personal details to the screen, e.g. Name, Address, Age, Phone number etc.**
 
 
-**4. Write and application that prints the following diamond shape. Don’t print any unneeded characters**
+**4. Write an application that prints the following diamond shape. Don’t print any unneeded characters**
 
 ```
        *
@@ -63,7 +63,7 @@ Commit your code to your. Give it a sensible comment, such as "Exercise 1 done".
 ```
 
 
-If you complete the exercises above, answer the following questions.
+If you complete the exercises above, answer the following questions and put the answers in `1results.md`.
  
 a. What is the latest version of the Java SDK that is available?\
 b. What is the difference between Java SE and Java ME?\
