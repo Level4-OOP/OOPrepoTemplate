@@ -1,6 +1,7 @@
 # 1 Getting Started
 ## Writing A Simple Java Program
 
+**All your work should be in you OOP repo under 1GettingStarted.**
 
 This week you are going to undertake some simple development work which should allow you to become familiar with your IDE. There are many different IDEs and people can prefer different ones for different reasons. You may have used PyCharm for Python and so find IntelliJ more to your liking (both are made by JetBrains and are very similar). 
 
@@ -25,12 +26,12 @@ void main()
    System.out.println("An Emergency Broadcast");
 }
 ```
-Note, this way of starting a Java program (unnamed/compact source file) is new to Java25. Previously it was necessary to define a class. We will do this in a subsequent week.
+Note, this way of starting a Java program (unnamed/compact source file) is available in Java25. Previously it was necessary to define a class. We will do this in a subsequent week.
 
 Introduce the following errors, one at a time. Note any messages that the compiler produces. Fix the previous error each time. If no error messages are produced, be prepared to explain why. Write this in your 1results.md,
 ensure your final code is compiling or you won't get the marks.
 
-
+Note that some of these changes will be noticable at compile-time and some at run-time (just because it compiles don't assume that it works).
 a. Change main to Main.\
 b. Change Emergency to emergency.\
 c. Remove the first quotation mark in the string.\
@@ -39,7 +40,7 @@ e. Change println to bogus.\
 f. Remove the semicolon at the end of the println statement.\
 g. Remove the last brace in the program.
 
-Now go to `README.md` and change "1 Hello World -- to do" to "1 Hello World -- completed on time" and  "2 An Emergency Broadcast-- to do" to "2 An Emergency Broadcast -- completed on time". Commit your code to your repo and give it a sensible commit message, such as "Exercise 1 done".
+Now go to `README.md` and change "1 Hello World -- to do" to "1 Hello World -- completed on time" and  "2 An Emergency Broadcast -- to do" to "2 An Emergency Broadcast -- completed on time". Commit your code to your repo and give it a sensible commit message, such as "Exercise 1 done".
 
 (You should do this for all of your exercises but it won't be stated here anymore).
 
